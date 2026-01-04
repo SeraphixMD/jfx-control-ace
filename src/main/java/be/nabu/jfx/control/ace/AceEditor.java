@@ -178,6 +178,12 @@ public class AceEditor {
 		}
 		this.theme = theme;
 	}
+	public void setFontSize(int size) {
+		setOption("fontSize", size);
+	}
+	public void setFontFamily(String family) {
+		setOption("fontFamily", "'" + family + "'");
+	}
 	private void setOption(String key, Object value) {
 		options.put(key, value);
 		if (loaded) {
